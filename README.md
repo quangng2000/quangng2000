@@ -4,7 +4,7 @@
 
 I focus on machine learning research. My projects explore program compilation into transformer components, speech restoration with pretrained audio representations, language-model steering with learned twisting functions and sequential Monte Carlo, and formal proofs of the mathematical foundations of learning.
 
-I'm also a **contributor and maintainer of [LemmaScript](https://github.com/midspiral/LemmaScript)**, a verification toolchain for TypeScript.
+I'm also a **co-creator of [LemmaSwift](https://github.com/midspiral/LemmaSwift)**, a verification toolchain for Swift, and a **contributor and maintainer of [LemmaScript](https://github.com/midspiral/LemmaScript)**, a verification toolchain for TypeScript.
 
 ## Research interests
 
@@ -106,6 +106,17 @@ I'm also a **contributor and maintainer of [LemmaScript](https://github.com/mids
       <h3><a href="https://github.com/quangng2000/lean-elbo">ELBO in Lean 4</a></h3>
       <p>A Lean 4 formalization of the evidence lower bound for finite, strictly positive probability distributions.</p>
       <p><a href="https://github.com/quangng2000/lean-elbo">Code</a> · <a href="https://quangng2000.github.io/projects/lean-elbo/">Project details</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <a href="https://github.com/midspiral/LemmaSwift"><strong>LemmaSwift</strong></a>
+      <br><sub>Swift + <code>//@</code> contracts → Dafny</sub>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/midspiral/LemmaSwift">LemmaSwift</a></h3>
+      <p><strong>Co-creator.</strong> A formal verification toolchain for Swift that translates <code>//@</code>-annotated Swift code to Dafny via SwiftSyntax and SourceKit.</p>
+      <p><a href="https://github.com/midspiral/LemmaSwift">Code</a> · <a href="https://github.com/midspiral/LemmaSwift/blob/main/Docs/SUBSET.md">Verified subset</a></p>
     </td>
   </tr>
   <tr>
