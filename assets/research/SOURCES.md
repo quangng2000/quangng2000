@@ -74,3 +74,13 @@ project concepts.
   This is a workflow illustration, not an official logo or a verification result.
 - The diagram does not imply that all TypeScript is supported or that proofs are
   automatically completed. LemmaScript is a tech preview.
+
+## LemmaSwift
+
+- File: `lemmaswift.svg` (520 × 320).
+- Original conceptual diagram based on the [official project README](https://github.com/midspiral/LemmaSwift)
+  and [verified subset documentation](https://github.com/midspiral/LemmaSwift/blob/main/Docs/SUBSET.md).
+- Shows Swift with `//@` comment annotations translated via SwiftSyntax and SourceKit to Dafny.
+  This is a workflow illustration, not an official logo or a verification result.
+- The diagram does not imply that all Swift is supported or that proofs are
+  automatically completed. LemmaSwift is a tech preview.

@@ -18,6 +18,18 @@ I'm also a **co-creator of [LemmaSwift](https://github.com/midspiral/LemmaSwift)
 <table>
   <tr>
     <td width="32%" valign="top">
+      <a href="https://quangng2000.github.io/projects/lemmaswift/">
+        <img src="assets/research/lemmaswift.svg" width="260" alt="Annotated Swift passes through LemmaSwift to Dafny via SwiftSyntax and SourceKit for formal verification.">
+      </a>
+    </td>
+    <td valign="top">
+      <h3><a href="https://github.com/midspiral/LemmaSwift">LemmaSwift</a></h3>
+      <p><strong>Co-creator.</strong> A formal verification toolchain for Swift that translates <code>//@</code> comment-annotated code to Dafny via SwiftSyntax and SourceKit.</p>
+      <p><a href="https://github.com/midspiral/LemmaSwift">Code</a> · <a href="https://github.com/midspiral/LemmaSwift/blob/main/Docs/SUBSET.md">Documentation</a> · <a href="https://quangng2000.github.io/projects/lemmaswift/">Project details</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
       <a href="https://quangng2000.github.io/projects/reuse-apple/">
         <img src="assets/research/reuse-apple.svg" width="260" alt="RE-USE Apple: offline speech enhancement with a shared Swift, MLX, and Metal inference engine.">
       </a>
@@ -106,17 +118,6 @@ I'm also a **co-creator of [LemmaSwift](https://github.com/midspiral/LemmaSwift)
       <h3><a href="https://github.com/quangng2000/lean-elbo">ELBO in Lean 4</a></h3>
       <p>A Lean 4 formalization of the evidence lower bound for finite, strictly positive probability distributions.</p>
       <p><a href="https://github.com/quangng2000/lean-elbo">Code</a> · <a href="https://quangng2000.github.io/projects/lean-elbo/">Project details</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="32%" valign="top">
-      <a href="https://github.com/midspiral/LemmaSwift"><strong>LemmaSwift</strong></a>
-      <br><sub>Swift + <code>//@</code> contracts → Dafny</sub>
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/midspiral/LemmaSwift">LemmaSwift</a></h3>
-      <p><strong>Co-creator.</strong> A formal verification toolchain for Swift that translates <code>//@</code>-annotated Swift code to Dafny via SwiftSyntax and SourceKit.</p>
-      <p><a href="https://github.com/midspiral/LemmaSwift">Code</a> · <a href="https://github.com/midspiral/LemmaSwift/blob/main/Docs/SUBSET.md">Verified subset</a></p>
     </td>
   </tr>
   <tr>
